@@ -1,0 +1,4 @@
+Total Employees: 4
+Total hours worked:207
+Average Hourly rate:19.5
+Total payroll cost:4320.0
